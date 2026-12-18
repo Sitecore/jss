@@ -15,7 +15,8 @@ const FEAASScripts = (): JSX.Element => {
     if (src.startsWith('http')) {
       const url = new URL(src);
       const domains: string[] = nextConfig().images?.domains || [];
-      const remotePatterns = nextConfig().images?.remotePatterns || [];
+      const remotePatterns: { protocol?: string; hostname: string }[] =
+        nextConfig().images?.remotePatterns || [];
       return (
         domains.some((domain) => url.hostname === domain) ||
         remotePatterns.some(
