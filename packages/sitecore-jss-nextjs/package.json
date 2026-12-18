@@ -14,7 +14,7 @@
     "generate-docs": "npx typedoc --plugin typedoc-plugin-markdown --readme none --out ../../ref-docs/sitecore-jss-nextjs --entryPoints src/index.ts --entryPoints src/monitoring/index.ts --entryPoints src/editing/index.ts --entryPoints src/middleware/index.ts --entryPoints src/context/index.ts --entryPoints src/utils/index.ts --entryPoints src/site/index.ts --entryPoints src/graphql/index.ts --githubPages false"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=20.9"
   },
   "author": {
     "name": "Sitecore Corporation",
@@ -51,7 +51,7 @@
     "eslint-plugin-react": "^7.37.5",
     "jsdom": "^21.1.0",
     "mocha": "^10.2.0",
-    "next": "^15.3.1",
+    "next": "^16.5.3",
     "nock": "^13.3.0",
     "nyc": "^15.1.0",
     "react": "^19.1.0",
@@ -64,7 +64,7 @@
   "peerDependencies": {
     "@sitecore-cloudsdk/events": "^0.5.1",
     "@sitecore-cloudsdk/personalize": "^0.5.1",
-    "next": "^15.3.1",
+    "next": "^16.5.3",
     "react": "^19.1.0",
     "react-dom": "^19.1.0"
   },
