@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[packages/sitecore-jss-react/src/components/Image.tsx:14](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-react/src/components/Image.tsx#L14)
+[packages/sitecore-jss-react/src/components/Image.tsx:14](https://github.com/Sitecore/jss/blob/f7443938ef/packages/sitecore-jss-react/src/components/Image.tsx#L14)
 
 ___
 
@@ -27,4 +27,4 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-react/src/components/Image.tsx:13](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-react/src/components/Image.tsx#L13)
+[packages/sitecore-jss-react/src/components/Image.tsx:13](https://github.com/Sitecore/jss/blob/f7443938ef/packages/sitecore-jss-react/src/components/Image.tsx#L13)

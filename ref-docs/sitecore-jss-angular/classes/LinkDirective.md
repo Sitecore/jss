@@ -59,7 +59,7 @@
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/link.directive.ts:18](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/link.directive.ts#L18)
+[packages/sitecore-jss-angular/src/components/link.directive.ts:18](https://github.com/Sitecore/jss/blob/f7443938ef/packages/sitecore-jss-angular/src/components/link.directive.ts#L18)
 
 ___
 
@@ -69,7 +69,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/link.directive.ts:16](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/link.directive.ts#L16)
+[packages/sitecore-jss-angular/src/components/link.directive.ts:16](https://github.com/Sitecore/jss/blob/f7443938ef/packages/sitecore-jss-angular/src/components/link.directive.ts#L16)
 
 ___
 
@@ -79,7 +79,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/link.directive.ts:32](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/link.directive.ts#L32)
+[packages/sitecore-jss-angular/src/components/link.directive.ts:32](https://github.com/Sitecore/jss/blob/f7443938ef/packages/sitecore-jss-angular/src/components/link.directive.ts#L32)
 
 ___
 
@@ -91,7 +91,7 @@ Custom template to render in Pages in Metadata edit mode if field value is empty
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/link.directive.ts:25](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/link.directive.ts#L25)
+[packages/sitecore-jss-angular/src/components/link.directive.ts:25](https://github.com/Sitecore/jss/blob/f7443938ef/packages/sitecore-jss-angular/src/components/link.directive.ts#L25)
 
 ___
 
@@ -101,7 +101,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/link.directive.ts:20](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/link.directive.ts#L20)
+[packages/sitecore-jss-angular/src/components/link.directive.ts:20](https://github.com/Sitecore/jss/blob/f7443938ef/packages/sitecore-jss-angular/src/components/link.directive.ts#L20)
 
 ___
 
@@ -111,7 +111,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/link.directive.ts:31](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/link.directive.ts#L31)
+[packages/sitecore-jss-angular/src/components/link.directive.ts:31](https://github.com/Sitecore/jss/blob/f7443938ef/packages/sitecore-jss-angular/src/components/link.directive.ts#L31)
 
 ___
 
@@ -121,7 +121,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/link.directive.ts:29](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/link.directive.ts#L29)
+[packages/sitecore-jss-angular/src/components/link.directive.ts:29](https://github.com/Sitecore/jss/blob/f7443938ef/packages/sitecore-jss-angular/src/components/link.directive.ts#L29)
 
 ___
 
@@ -131,7 +131,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/link.directive.ts:28](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/link.directive.ts#L28)
+[packages/sitecore-jss-angular/src/components/link.directive.ts:28](https://github.com/Sitecore/jss/blob/f7443938ef/packages/sitecore-jss-angular/src/components/link.directive.ts#L28)
 
 ___
 
@@ -141,7 +141,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/link.directive.ts:27](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/link.directive.ts#L27)
+[packages/sitecore-jss-angular/src/components/link.directive.ts:27](https://github.com/Sitecore/jss/blob/f7443938ef/packages/sitecore-jss-angular/src/components/link.directive.ts#L27)
 
 ## Methods
 
@@ -155,7 +155,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/link.directive.ts:122](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/link.directive.ts#L122)
+[packages/sitecore-jss-angular/src/components/link.directive.ts:122](https://github.com/Sitecore/jss/blob/f7443938ef/packages/sitecore-jss-angular/src/components/link.directive.ts#L122)
 
 ___
 
@@ -179,7 +179,7 @@ OnChanges.ngOnChanges
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/link.directive.ts:34](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/link.directive.ts#L34)
+[packages/sitecore-jss-angular/src/components/link.directive.ts:34](https://github.com/Sitecore/jss/blob/f7443938ef/packages/sitecore-jss-angular/src/components/link.directive.ts#L34)
 
 ___
 
@@ -200,7 +200,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/link.directive.ts:102](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/link.directive.ts#L102)
+[packages/sitecore-jss-angular/src/components/link.directive.ts:102](https://github.com/Sitecore/jss/blob/f7443938ef/packages/sitecore-jss-angular/src/components/link.directive.ts#L102)
 
 ___
 
@@ -221,7 +221,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/link.directive.ts:46](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/link.directive.ts#L46)
+[packages/sitecore-jss-angular/src/components/link.directive.ts:46](https://github.com/Sitecore/jss/blob/f7443938ef/packages/sitecore-jss-angular/src/components/link.directive.ts#L46)
 
 ___
 
@@ -243,7 +243,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/link.directive.ts:60](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/link.directive.ts#L60)
+[packages/sitecore-jss-angular/src/components/link.directive.ts:60](https://github.com/Sitecore/jss/blob/f7443938ef/packages/sitecore-jss-angular/src/components/link.directive.ts#L60)
 
 ___
 
@@ -257,4 +257,4 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/link.directive.ts:83](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/link.directive.ts#L83)
+[packages/sitecore-jss-angular/src/components/link.directive.ts:83](https://github.com/Sitecore/jss/blob/f7443938ef/packages/sitecore-jss-angular/src/components/link.directive.ts#L83)
