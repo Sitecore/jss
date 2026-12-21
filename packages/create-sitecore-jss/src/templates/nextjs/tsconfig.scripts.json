@@ -6,6 +6,7 @@
 		]
 	},
 	"compilerOptions": {
-		"module": "commonjs"
+		"module": "commonjs",
+		"moduleResolution": "node"
 	}
 }

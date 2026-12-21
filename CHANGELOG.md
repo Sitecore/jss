@@ -9,6 +9,16 @@ Our versioning strategy is as follows:
 - Minor: may include breaking changes in framework packages (e.g. framework upgrades, new features, improvements)
 - Major: may include breaking changes in core packages (e.g. major architectural changes, major features)
 
+## Unreleased
+
+### 🛠 Breaking Changes
+
+* `[sitecore-jss-nextjs]` `[create-sitecore-jss]` Upgrade to Next.js 16. Next.js 15 is no longer supported ([#2231](https://github.com/Sitecore/jss/pull/2231)):
+  * `next` peer dependency updated to `^16.5.3`
+  * Node.js version must be at least v20.9, the minimum Next.js 16 supports
+  * Next.js 16 deprecates the `middleware` file convention in favor of `proxy`, which runs on the Node.js runtime. The SDK middleware (`MultisiteMiddleware`, `RedirectsMiddleware`, `PersonalizeMiddleware`) works from `proxy.ts` without changes
+  * The Next.js templates are updated accordingly. See the upgrade guide for the changes to apply to existing apps
+
 ## 21.11.0
 
 ### 🛠 Breaking Changes

@@ -34,6 +34,14 @@ const nextConfig = {
   // can be served from the Next.js Image Optimization API
   // see https://nextjs.org/docs/app/api-reference/components/image#remotepatterns
   images: {
+    // Next.js 16 rejects local images with a query string unless they match a localPatterns entry.
+    // see https://nextjs.org/docs/app/api-reference/components/image#localpatterns
+    localPatterns: [
+      // Sitecore media proxied through the '/-/:path*' rewrite below; any query string is allowed (e.g. h, w, mw, hash, rev)
+      { pathname: '/-/**' },
+      // any other local image (e.g. from /public), without a query string
+      { pathname: '/**', search: '' },
+    ],
     remotePatterns: [
       {
         protocol: 'https',
