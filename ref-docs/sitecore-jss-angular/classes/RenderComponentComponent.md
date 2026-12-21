@@ -52,7 +52,7 @@ Useful inside templated placeholders.
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/render-component.component.ts:40](https://github.com/Sitecore/jss/blob/0eb01d0886/packages/sitecore-jss-angular/src/components/render-component.component.ts#L40)
+[packages/sitecore-jss-angular/src/components/render-component.component.ts:40](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/render-component.component.ts#L40)
 
 ___
 
@@ -66,7 +66,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/render-component.component.ts:39](https://github.com/Sitecore/jss/blob/0eb01d0886/packages/sitecore-jss-angular/src/components/render-component.component.ts#L39)
+[packages/sitecore-jss-angular/src/components/render-component.component.ts:39](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/render-component.component.ts#L39)
 
 ___
 
@@ -76,7 +76,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/render-component.component.ts:43](https://github.com/Sitecore/jss/blob/0eb01d0886/packages/sitecore-jss-angular/src/components/render-component.component.ts#L43)
+[packages/sitecore-jss-angular/src/components/render-component.component.ts:43](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/render-component.component.ts#L43)
 
 ___
 
@@ -86,7 +86,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/render-component.component.ts:41](https://github.com/Sitecore/jss/blob/0eb01d0886/packages/sitecore-jss-angular/src/components/render-component.component.ts#L41)
+[packages/sitecore-jss-angular/src/components/render-component.component.ts:41](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/render-component.component.ts#L41)
 
 ___
 
@@ -96,7 +96,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/render-component.component.ts:42](https://github.com/Sitecore/jss/blob/0eb01d0886/packages/sitecore-jss-angular/src/components/render-component.component.ts#L42)
+[packages/sitecore-jss-angular/src/components/render-component.component.ts:42](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/render-component.component.ts#L42)
 
 ___
 
@@ -106,7 +106,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/render-component.component.ts:44](https://github.com/Sitecore/jss/blob/0eb01d0886/packages/sitecore-jss-angular/src/components/render-component.component.ts#L44)
+[packages/sitecore-jss-angular/src/components/render-component.component.ts:44](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/render-component.component.ts#L44)
 
 ___
 
@@ -120,7 +120,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/render-component.component.ts:36](https://github.com/Sitecore/jss/blob/0eb01d0886/packages/sitecore-jss-angular/src/components/render-component.component.ts#L36)
+[packages/sitecore-jss-angular/src/components/render-component.component.ts:36](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/render-component.component.ts#L36)
 
 ___
 
@@ -130,7 +130,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/render-component.component.ts:35](https://github.com/Sitecore/jss/blob/0eb01d0886/packages/sitecore-jss-angular/src/components/render-component.component.ts#L35)
+[packages/sitecore-jss-angular/src/components/render-component.component.ts:35](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/render-component.component.ts#L35)
 
 ___
 
@@ -140,7 +140,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/render-component.component.ts:37](https://github.com/Sitecore/jss/blob/0eb01d0886/packages/sitecore-jss-angular/src/components/render-component.component.ts#L37)
+[packages/sitecore-jss-angular/src/components/render-component.component.ts:37](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/render-component.component.ts#L37)
 
 ## Accessors
 
@@ -160,7 +160,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/render-component.component.ts:48](https://github.com/Sitecore/jss/blob/0eb01d0886/packages/sitecore-jss-angular/src/components/render-component.component.ts#L48)
+[packages/sitecore-jss-angular/src/components/render-component.component.ts:48](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/render-component.component.ts#L48)
 
 ## Methods
 
@@ -174,7 +174,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/render-component.component.ts:87](https://github.com/Sitecore/jss/blob/0eb01d0886/packages/sitecore-jss-angular/src/components/render-component.component.ts#L87)
+[packages/sitecore-jss-angular/src/components/render-component.component.ts:87](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/render-component.component.ts#L87)
 
 ___
 
@@ -195,7 +195,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/render-component.component.ts:62](https://github.com/Sitecore/jss/blob/0eb01d0886/packages/sitecore-jss-angular/src/components/render-component.component.ts#L62)
+[packages/sitecore-jss-angular/src/components/render-component.component.ts:62](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/render-component.component.ts#L62)
 
 ___
 
@@ -216,7 +216,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/render-component.component.ts:72](https://github.com/Sitecore/jss/blob/0eb01d0886/packages/sitecore-jss-angular/src/components/render-component.component.ts#L72)
+[packages/sitecore-jss-angular/src/components/render-component.component.ts:72](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/render-component.component.ts#L72)
 
 ___
 
@@ -240,4 +240,4 @@ OnChanges.ngOnChanges
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/render-component.component.ts:56](https://github.com/Sitecore/jss/blob/0eb01d0886/packages/sitecore-jss-angular/src/components/render-component.component.ts#L56)
+[packages/sitecore-jss-angular/src/components/render-component.component.ts:56](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/render-component.component.ts#L56)
