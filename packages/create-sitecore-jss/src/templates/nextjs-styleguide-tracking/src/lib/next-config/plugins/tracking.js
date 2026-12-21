@@ -1,7 +1,6 @@
-const { constants } = require('@sitecore-jss/sitecore-jss-nextjs');
 const jssConfig = require('../../../temp/config');
 
-const isDisconnected = process.env.JSS_MODE === constants.JSS_MODE.DISCONNECTED;
+const isDisconnected = process.env.JSS_MODE === 'disconnected';
 
 /**
  * @param {import('next').NextConfig} nextConfig
