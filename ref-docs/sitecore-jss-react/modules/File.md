@@ -16,4 +16,4 @@
 
 #### Defined in
 
-[packages/sitecore-jss-react/src/components/File.tsx:48](https://github.com/Sitecore/jss/blob/f7443938ef/packages/sitecore-jss-react/src/components/File.tsx#L48)
+[packages/sitecore-jss-react/src/components/File.tsx:48](https://github.com/Sitecore/jss/blob/03dd0cf35d/packages/sitecore-jss-react/src/components/File.tsx#L48)

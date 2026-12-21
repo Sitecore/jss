@@ -20,4 +20,4 @@
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/services/placeholder.token.ts:94](https://github.com/Sitecore/jss/blob/f7443938ef/packages/sitecore-jss-angular/src/services/placeholder.token.ts#L94)
+[packages/sitecore-jss-angular/src/services/placeholder.token.ts:94](https://github.com/Sitecore/jss/blob/03dd0cf35d/packages/sitecore-jss-angular/src/services/placeholder.token.ts#L94)

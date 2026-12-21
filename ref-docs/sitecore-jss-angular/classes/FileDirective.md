@@ -40,7 +40,7 @@ File fields cannot be managed via the EE. We never output "editable."
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/file.directive.ts:18](https://github.com/Sitecore/jss/blob/f7443938ef/packages/sitecore-jss-angular/src/components/file.directive.ts#L18)
+[packages/sitecore-jss-angular/src/components/file.directive.ts:18](https://github.com/Sitecore/jss/blob/03dd0cf35d/packages/sitecore-jss-angular/src/components/file.directive.ts#L18)
 
 ___
 
@@ -50,7 +50,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/file.directive.ts:22](https://github.com/Sitecore/jss/blob/f7443938ef/packages/sitecore-jss-angular/src/components/file.directive.ts#L22)
+[packages/sitecore-jss-angular/src/components/file.directive.ts:22](https://github.com/Sitecore/jss/blob/03dd0cf35d/packages/sitecore-jss-angular/src/components/file.directive.ts#L22)
 
 ___
 
@@ -60,7 +60,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/file.directive.ts:21](https://github.com/Sitecore/jss/blob/f7443938ef/packages/sitecore-jss-angular/src/components/file.directive.ts#L21)
+[packages/sitecore-jss-angular/src/components/file.directive.ts:21](https://github.com/Sitecore/jss/blob/03dd0cf35d/packages/sitecore-jss-angular/src/components/file.directive.ts#L21)
 
 ___
 
@@ -70,7 +70,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/file.directive.ts:20](https://github.com/Sitecore/jss/blob/f7443938ef/packages/sitecore-jss-angular/src/components/file.directive.ts#L20)
+[packages/sitecore-jss-angular/src/components/file.directive.ts:20](https://github.com/Sitecore/jss/blob/03dd0cf35d/packages/sitecore-jss-angular/src/components/file.directive.ts#L20)
 
 ## Methods
 
@@ -94,7 +94,7 @@ OnChanges.ngOnChanges
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/file.directive.ts:24](https://github.com/Sitecore/jss/blob/f7443938ef/packages/sitecore-jss-angular/src/components/file.directive.ts#L24)
+[packages/sitecore-jss-angular/src/components/file.directive.ts:24](https://github.com/Sitecore/jss/blob/03dd0cf35d/packages/sitecore-jss-angular/src/components/file.directive.ts#L24)
 
 ___
 
@@ -108,4 +108,4 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/file.directive.ts:35](https://github.com/Sitecore/jss/blob/f7443938ef/packages/sitecore-jss-angular/src/components/file.directive.ts#L35)
+[packages/sitecore-jss-angular/src/components/file.directive.ts:35](https://github.com/Sitecore/jss/blob/03dd0cf35d/packages/sitecore-jss-angular/src/components/file.directive.ts#L35)

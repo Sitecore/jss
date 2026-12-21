@@ -16,4 +16,4 @@
 
 #### Defined in
 
-[packages/sitecore-jss-react/src/components/Date.tsx:60](https://github.com/Sitecore/jss/blob/f7443938ef/packages/sitecore-jss-react/src/components/Date.tsx#L60)
+[packages/sitecore-jss-react/src/components/Date.tsx:60](https://github.com/Sitecore/jss/blob/03dd0cf35d/packages/sitecore-jss-react/src/components/Date.tsx#L60)

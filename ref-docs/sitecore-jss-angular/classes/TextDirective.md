@@ -40,7 +40,7 @@
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/text.directive.ts:17](https://github.com/Sitecore/jss/blob/f7443938ef/packages/sitecore-jss-angular/src/components/text.directive.ts#L17)
+[packages/sitecore-jss-angular/src/components/text.directive.ts:17](https://github.com/Sitecore/jss/blob/03dd0cf35d/packages/sitecore-jss-angular/src/components/text.directive.ts#L17)
 
 ___
 
@@ -50,7 +50,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/text.directive.ts:19](https://github.com/Sitecore/jss/blob/f7443938ef/packages/sitecore-jss-angular/src/components/text.directive.ts#L19)
+[packages/sitecore-jss-angular/src/components/text.directive.ts:19](https://github.com/Sitecore/jss/blob/03dd0cf35d/packages/sitecore-jss-angular/src/components/text.directive.ts#L19)
 
 ___
 
@@ -60,7 +60,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/text.directive.ts:21](https://github.com/Sitecore/jss/blob/f7443938ef/packages/sitecore-jss-angular/src/components/text.directive.ts#L21)
+[packages/sitecore-jss-angular/src/components/text.directive.ts:21](https://github.com/Sitecore/jss/blob/03dd0cf35d/packages/sitecore-jss-angular/src/components/text.directive.ts#L21)
 
 ___
 
@@ -70,7 +70,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/text.directive.ts:25](https://github.com/Sitecore/jss/blob/f7443938ef/packages/sitecore-jss-angular/src/components/text.directive.ts#L25)
+[packages/sitecore-jss-angular/src/components/text.directive.ts:25](https://github.com/Sitecore/jss/blob/03dd0cf35d/packages/sitecore-jss-angular/src/components/text.directive.ts#L25)
 
 ___
 
@@ -80,7 +80,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/text.directive.ts:27](https://github.com/Sitecore/jss/blob/f7443938ef/packages/sitecore-jss-angular/src/components/text.directive.ts#L27)
+[packages/sitecore-jss-angular/src/components/text.directive.ts:27](https://github.com/Sitecore/jss/blob/03dd0cf35d/packages/sitecore-jss-angular/src/components/text.directive.ts#L27)
 
 ___
 
@@ -90,7 +90,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/text.directive.ts:23](https://github.com/Sitecore/jss/blob/f7443938ef/packages/sitecore-jss-angular/src/components/text.directive.ts#L23)
+[packages/sitecore-jss-angular/src/components/text.directive.ts:23](https://github.com/Sitecore/jss/blob/03dd0cf35d/packages/sitecore-jss-angular/src/components/text.directive.ts#L23)
 
 ## Methods
 
@@ -114,7 +114,7 @@ OnChanges.ngOnChanges
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/text.directive.ts:29](https://github.com/Sitecore/jss/blob/f7443938ef/packages/sitecore-jss-angular/src/components/text.directive.ts#L29)
+[packages/sitecore-jss-angular/src/components/text.directive.ts:29](https://github.com/Sitecore/jss/blob/03dd0cf35d/packages/sitecore-jss-angular/src/components/text.directive.ts#L29)
 
 ___
 
@@ -128,4 +128,4 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/text.directive.ts:40](https://github.com/Sitecore/jss/blob/f7443938ef/packages/sitecore-jss-angular/src/components/text.directive.ts#L40)
+[packages/sitecore-jss-angular/src/components/text.directive.ts:40](https://github.com/Sitecore/jss/blob/03dd0cf35d/packages/sitecore-jss-angular/src/components/text.directive.ts#L40)
