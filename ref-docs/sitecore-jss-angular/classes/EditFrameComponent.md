@@ -44,7 +44,7 @@
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/editframe.component.ts:31](https://github.com/Sitecore/jss/blob/0eb01d0886/packages/sitecore-jss-angular/src/components/editframe.component.ts#L31)
+[packages/sitecore-jss-angular/src/components/editframe.component.ts:31](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/editframe.component.ts#L31)
 
 ___
 
@@ -54,7 +54,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/editframe.component.ts:47](https://github.com/Sitecore/jss/blob/0eb01d0886/packages/sitecore-jss-angular/src/components/editframe.component.ts#L47)
+[packages/sitecore-jss-angular/src/components/editframe.component.ts:47](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/editframe.component.ts#L47)
 
 ___
 
@@ -64,7 +64,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/editframe.component.ts:37](https://github.com/Sitecore/jss/blob/0eb01d0886/packages/sitecore-jss-angular/src/components/editframe.component.ts#L37)
+[packages/sitecore-jss-angular/src/components/editframe.component.ts:37](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/editframe.component.ts#L37)
 
 ___
 
@@ -74,7 +74,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/editframe.component.ts:29](https://github.com/Sitecore/jss/blob/0eb01d0886/packages/sitecore-jss-angular/src/components/editframe.component.ts#L29)
+[packages/sitecore-jss-angular/src/components/editframe.component.ts:29](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/editframe.component.ts#L29)
 
 ___
 
@@ -84,7 +84,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/editframe.component.ts:46](https://github.com/Sitecore/jss/blob/0eb01d0886/packages/sitecore-jss-angular/src/components/editframe.component.ts#L46)
+[packages/sitecore-jss-angular/src/components/editframe.component.ts:46](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/editframe.component.ts#L46)
 
 ___
 
@@ -94,7 +94,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/editframe.component.ts:45](https://github.com/Sitecore/jss/blob/0eb01d0886/packages/sitecore-jss-angular/src/components/editframe.component.ts#L45)
+[packages/sitecore-jss-angular/src/components/editframe.component.ts:45](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/editframe.component.ts#L45)
 
 ___
 
@@ -104,7 +104,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/editframe.component.ts:39](https://github.com/Sitecore/jss/blob/0eb01d0886/packages/sitecore-jss-angular/src/components/editframe.component.ts#L39)
+[packages/sitecore-jss-angular/src/components/editframe.component.ts:39](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/editframe.component.ts#L39)
 
 ___
 
@@ -114,7 +114,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/editframe.component.ts:41](https://github.com/Sitecore/jss/blob/0eb01d0886/packages/sitecore-jss-angular/src/components/editframe.component.ts#L41)
+[packages/sitecore-jss-angular/src/components/editframe.component.ts:41](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/editframe.component.ts#L41)
 
 ___
 
@@ -124,7 +124,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/editframe.component.ts:33](https://github.com/Sitecore/jss/blob/0eb01d0886/packages/sitecore-jss-angular/src/components/editframe.component.ts#L33)
+[packages/sitecore-jss-angular/src/components/editframe.component.ts:33](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/editframe.component.ts#L33)
 
 ___
 
@@ -134,7 +134,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/editframe.component.ts:35](https://github.com/Sitecore/jss/blob/0eb01d0886/packages/sitecore-jss-angular/src/components/editframe.component.ts#L35)
+[packages/sitecore-jss-angular/src/components/editframe.component.ts:35](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/editframe.component.ts#L35)
 
 ## Methods
 
@@ -148,7 +148,7 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/editframe.component.ts:71](https://github.com/Sitecore/jss/blob/0eb01d0886/packages/sitecore-jss-angular/src/components/editframe.component.ts#L71)
+[packages/sitecore-jss-angular/src/components/editframe.component.ts:71](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/editframe.component.ts#L71)
 
 ___
 
@@ -166,4 +166,4 @@ OnChanges.ngOnChanges
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/editframe.component.ts:49](https://github.com/Sitecore/jss/blob/0eb01d0886/packages/sitecore-jss-angular/src/components/editframe.component.ts#L49)
+[packages/sitecore-jss-angular/src/components/editframe.component.ts:49](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/editframe.component.ts#L49)

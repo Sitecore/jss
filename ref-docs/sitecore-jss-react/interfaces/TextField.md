@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[packages/sitecore-jss-react/src/components/Text.tsx:5](https://github.com/Sitecore/jss/blob/0eb01d0886/packages/sitecore-jss-react/src/components/Text.tsx#L5)
+[packages/sitecore-jss-react/src/components/Text.tsx:5](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-react/src/components/Text.tsx#L5)
 
 ___
 
@@ -27,4 +27,4 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-react/src/components/Text.tsx:4](https://github.com/Sitecore/jss/blob/0eb01d0886/packages/sitecore-jss-react/src/components/Text.tsx#L4)
+[packages/sitecore-jss-react/src/components/Text.tsx:4](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-react/src/components/Text.tsx#L4)
