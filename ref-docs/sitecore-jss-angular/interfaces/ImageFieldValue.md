@@ -27,7 +27,7 @@
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/rendering-field.ts:25](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/rendering-field.ts#L25)
+[packages/sitecore-jss-angular/src/components/rendering-field.ts:25](https://github.com/Sitecore/jss/blob/f7443938ef/packages/sitecore-jss-angular/src/components/rendering-field.ts#L25)
 
 ___
 
@@ -37,4 +37,4 @@ ___
 
 #### Defined in
 
-[packages/sitecore-jss-angular/src/components/rendering-field.ts:26](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-angular/src/components/rendering-field.ts#L26)
+[packages/sitecore-jss-angular/src/components/rendering-field.ts:26](https://github.com/Sitecore/jss/blob/f7443938ef/packages/sitecore-jss-angular/src/components/rendering-field.ts#L26)

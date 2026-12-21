@@ -16,4 +16,4 @@
 
 #### Defined in
 
-[packages/sitecore-jss-react/src/components/Text.tsx:99](https://github.com/Sitecore/jss/blob/f14a6ccb2a/packages/sitecore-jss-react/src/components/Text.tsx#L99)
+[packages/sitecore-jss-react/src/components/Text.tsx:99](https://github.com/Sitecore/jss/blob/f7443938ef/packages/sitecore-jss-react/src/components/Text.tsx#L99)
